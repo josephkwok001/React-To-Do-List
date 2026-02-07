@@ -18,16 +18,14 @@ A modern, feature-rich to-do list application built with React. Clean design, sm
 - 📱 **Responsive Design** - Works seamlessly on desktop and mobile
 - 🎨 **Modern UI** - Beautiful gradient background with smooth animations
 
-## 🚀 Demo
-
-[Live Demo](#) <!-- Add your deployment link here -->
 
 ## 🛠️ Technologies Used
 
 - **React** - Component-based UI library
-- **CSS3** - Modern styling with gradients and animations
-- **LocalStorage API** - Client-side data persistence
-- **Vite** - Fast build tool and development server
+- **CSS** - Modern styling with gradients and animations
+- **JavaScript**
+
+http://localhost:5173/
 
 ## 📦 Installation
 
@@ -59,20 +57,6 @@ npm run dev
 - **Filter tasks**: Click "All", "Active", or "Completed" to filter your view
 - **Clear completed**: Click "Clear Completed" to remove all finished tasks
 
-## 📁 Project Structure
-
-```
-react-todo-list/
-├── src/
-│   ├── App.jsx           # Main app component
-│   ├── ToDoList.jsx      # To-do list component with all functionality
-│   ├── main.jsx          # React entry point
-│   └── index.css         # Global styles and animations
-├── public/
-├── package.json
-└── README.md
-```
-
 ## 🎨 Features in Detail
 
 ### Task Management
@@ -96,31 +80,3 @@ The app adapts to different screen sizes:
 - Tablet: Optimized spacing and button sizes
 - Mobile: Stacked layout for better touch interaction
 
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Built with React and modern web technologies
-- Inspired by the need for a simple, elegant task management solution
-- Icons from emoji set
-
-## 📧 Contact
-
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter) - your.email@example.com
-
-Project Link: [https://github.com/yourusername/react-todo-list](https://github.com/yourusername/react-todo-list)
-
----
-
-⭐ Star this repo if you find it helpful!
