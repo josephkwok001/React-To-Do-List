@@ -25,16 +25,14 @@ A modern, feature-rich to-do list application built with React. Clean design, sm
 - **CSS** - Modern styling with gradients and animations
 - **JavaScript**
 
-http://localhost:5173/
 
 ## 📦 Installation
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/react-todo-list.git
-cd react-todo-list
+git clone https://github.com/josephkwok001/React-To-Do-List.git
+cd React-To-Do-List
 ```
-
 2. Install dependencies:
 ```bash
 npm install
