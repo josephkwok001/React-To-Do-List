@@ -16,7 +16,7 @@ A modern, feature-rich to-do list application built with React. Clean design, sm
 - 🎯 **Task Reordering** - Move tasks up and down with arrow buttons
 - 🗑️ **Bulk Delete** - Clear all completed tasks at once
 - 📱 **Responsive Design** - Works seamlessly on desktop and mobile
-- 🎨 **Modern UI** - Beautiful gradient background with smooth animations
+- 🎨 **Modern UI** - Beautiful gradient background with smooth animations 
 
 
 ## 🛠️ Technologies Used
